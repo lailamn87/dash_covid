@@ -19,7 +19,7 @@ d. Crie uma variável df e atribua a mesma a leitura do arquivo de Covid-19;
 e. Dê um nome para seu painel (Dica: use st.title() ).
 """
 
-!pip install -q streamlit
+
 
 import pandas as pd
 import plotly.express as px
